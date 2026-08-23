@@ -53,28 +53,63 @@ live with intention.
 
 ## Download
 
-ScarcityClock is a Swift Package. The easiest way to run it is with the Swift
-toolchain, or inside Xcode.
+ScarcityClock ships as a ready-to-run macOS app. Install it in seconds — no
+toolchain required.
 
 ### Requirements
 
 | Requirement | Version |
 | ----------- | ------- |
 | macOS       | 14.0 (Sonoma) or later |
-| Swift       | 6.0 toolchain or later |
-| Xcode       | 15.0 or later (optional) |
 
-### Run with Swift
+### Install from the `.dmg`
+
+1. Download the latest `ScarcityClock-<version>.dmg` from the
+   [Releases](https://github.com/IFKA/ScarcityClock/releases) page.
+2. Open the disk image and drag <kbd>ScarcityClock</kbd> into <kbd>Applications</kbd>.
+3. Launch it from the Dock or Spotlight.
+
+> **First launch:** because ScarcityClock is self-signed (no paid Apple
+> Developer account), macOS may show a warning. Right-click the app in
+> Applications and choose <kbd>Open</kbd> once, or open it from System
+> Settings → Privacy & Security and click <kbd>Open</kbd>.
+
+### Install with Homebrew
+
+Coming soon.
+
+### Uninstall
+
+ScarcityClock stores your settings in `UserDefaults`. To remove it completely:
 
 ```bash
-swift run
+# Option A: use the bundled helper
+./scripts/uninstall.sh
+
+# Option B: do it manually
+rm -rf "/Applications/ScarcityClock.app"
+defaults delete com.ifka.scarcityclock
 ```
 
-### Run with Xcode
+### Build it yourself
 
-1. Open `Package.swift` in Xcode.
-2. Select the **ScarcityClock** scheme.
-3. Press <kbd>⌘</kbd> <kbd>R</kbd> to run.
+You can build the app locally. This requires the Swift toolchain and the
+Xcode Command Line Tools (for `codesign`).
+
+```bash
+# Install codesign if needed
+xcode-select --install
+
+# Build a signed .app and a .dmg into ./artifacts
+./scripts/build.sh
+```
+
+### Automatic releases
+
+Push a git tag (e.g. `git tag v1.0.0 && git push --tags`) and the
+[Build & Release](.github/workflows/build.yml) workflow builds the `.dmg` on
+GitHub's macOS runners and publishes it as a GitHub Release automatically. You
+can also trigger it manually from the Actions tab.
 
 ## Usage
 

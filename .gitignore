@@ -7,6 +7,9 @@ xcuserdata/
 .swiftpm/
 DerivedData/
 
+# Build artifacts
+artifacts/
+
 # macOS
 .DS_Store
 
