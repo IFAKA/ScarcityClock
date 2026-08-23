@@ -9,7 +9,7 @@
 
 **ScarcityClock** is a minimal, native macOS menu-bar app that keeps time's
 finite nature in plain view. A rolling digital countdown of raw seconds sits
-quietly in your menu bar — a gentle, always-present memento mori that reminds
+quietly in your menu bar, a gentle, always-present memento mori that reminds
 you to focus on what matters.
 
 No notifications. No accounts. No network. Just the clock.
@@ -23,32 +23,32 @@ No notifications. No accounts. No network. Just the clock.
 
 ## Why
 
-We measure our lives in days, goals, and deadlines — but we rarely *feel* the
+We measure our lives in days, goals, and deadlines, but we rarely *feel* the
 actual seconds slipping by. ScarcityClock turns an abstract concept into a
 single, elegant number in your menu bar, so every glance is a small reminder to
 live with intention.
 
 ## Features
 
-- **🕢 Always-visible countdown** — Raw seconds until your chosen target,
+- **🕢 Always-visible countdown:** Raw seconds until your chosen target,
   displayed directly in the macOS menu bar.
-- **🎬 Rolling digit animation** — Changed digits roll vertically once per
+- **🎬 Rolling digit animation:** Changed digits roll vertically once per
   second for a tactile, mechanical-clock feel.
-- **🎯 Meaningful presets** — Click the counter to pick a target:
+- **🎯 Meaningful presets:** Click the counter to pick a target:
   - Life expectancy (based on your birth date and a lifespan you choose)
   - End of year
   - End of month
   - End of today
   - Next birthday
   - Custom date & time (with optional daily / weekly / monthly / yearly repeat)
-- **🍎 100% native** — Built with SwiftUI and AppKit. No third-party
+- **🍎 100% native:** Built with SwiftUI and AppKit. No third-party
   dependencies, no frameworks, no bundled runtime.
-- **🚫 Zero distractions** — No Dock icon, no notifications, no pop-ups.
-- **🌐 Offline first** — No network access, no databases, no polling. It never
+- **🚫 Zero distractions:** No Dock icon, no notifications, no pop-ups.
+- **🌐 Offline first:** No network access, no databases, no polling. It never
   calls home.
-- **💤 Sleep-aware** — While your Mac sleeps, no ticks are counted. On wake it
+- **💤 Sleep-aware:** While your Mac sleeps, no ticks are counted. On wake it
   recomputes the countdown from the actual target date, so it's always accurate.
-- **💾 Remembers your choice** — Your selected target and settings persist
+- **💾 Remembers your choice:** Your selected target and settings persist
   across launches via `UserDefaults`.
 
 ## Download
@@ -80,10 +80,10 @@ swift run
 
 1. Launch ScarcityClock. A countdown of raw seconds appears in your menu bar.
 2. **Click the counter** to open settings and choose a target:
-   - **Life expectancy** — set your birth date and expected lifespan.
-   - **End of year / month / today** — the end of the current period.
-   - **Next birthday** — the upcoming anniversary of your birth date.
-   - **Custom** — pick any date and time, and optionally repeat it daily,
+   - **Life expectancy:** set your birth date and expected lifespan.
+   - **End of year / month / today:** the end of the current period.
+   - **Next birthday:** the upcoming anniversary of your birth date.
+   - **Custom:** pick any date and time, and optionally repeat it daily,
      weekly, monthly, or yearly.
 3. The menu bar updates every second. Open settings again anytime to change
    your target.
@@ -127,10 +127,10 @@ ScarcityClock/
 
 The entire app lives in `main.swift` for simplicity:
 
-- **`CountdownModel`** — Observable state machine that resolves the next target
+- **`CountdownModel`:** Observable state machine that resolves the next target
   date and persists settings.
-- **`SettingsView`** — SwiftUI form for choosing a target and its parameters.
-- **`AppDelegate`** — Wires up the menu-bar status item, the popover, and the
+- **`SettingsView`:** SwiftUI form for choosing a target and its parameters.
+- **`AppDelegate`:** Wires up the menu-bar status item, the popover, and the
   per-second timer.
 
 ## Roadmap
@@ -149,7 +149,7 @@ before opening a PR.
 ## Related
 
 If you like ScarcityClock, you might also enjoy apps that promote focus and
-intentional living — memento mori tools, time-tracking, and distraction
+intentional living: memento mori tools, time-tracking, and distraction
 blockers.
 
 ## License
